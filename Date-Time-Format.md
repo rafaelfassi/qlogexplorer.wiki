@@ -1,5 +1,3 @@
-# Date Time Format
-
 When the column is defined as `Date Time` type, the format must be specified.
 
 ![image](https://github.com/rafaelfassi/qlogexplorer/raw/master/screenshots/template-columns.png)
