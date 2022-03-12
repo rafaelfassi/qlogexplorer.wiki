@@ -1,1 +1,1 @@
-Welcome to the qlogexplorer wiki!
+Welcome to the QLogExplorer wiki!
