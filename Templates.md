@@ -7,6 +7,8 @@ Different systems may have different kind of log info, so a template can be crea
 To open a file, it's require to specify if the file is of JSON or TEXT type.  
 When a template is saved, it will be include as another option to open the file.
 
+![image](https://github.com/rafaelfassi/qlogexplorer/raw/master/screenshots/open-with-template.png)
+
 As `QLogExplorer` is template oriented, even when the file is opened as JSON or TEXT, a temporary template is created to handle that file, so `Columns` can be defined, as well as `Highlighters` and `Predefined Filters`.  
 Only the template name is required to save a template, so after defining a name, the save option will be enabled.
 
