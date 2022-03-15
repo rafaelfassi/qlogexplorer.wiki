@@ -67,7 +67,7 @@ Now the content of all lines that don't match the regex will be placed in the **
 
 ## Highlighters
 
-Highlighters can be defined in the template to change the color of rows that contain entries that requires more attention.
+Highlighters can be defined in the template to change the color of rows that require more attention.
 
 ![image](https://github.com/rafaelfassi/qlogexplorer/raw/master/screenshots/template-highlighters.png)
 
