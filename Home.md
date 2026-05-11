@@ -7,4 +7,4 @@ __Please use the menu to browse topics__
 
 ## Quick introductory video
 
-![introduction](https://rafaelfassi.github.io/qlogexplorer/assets/QLogExplorerIntro.mp4)
+[![introduction](https://rafaelfassi.github.io/qlogexplorer/assets/QLogExplorerIntroThumbnail.png?raw=true)](https://rafaelfassi.github.io/qlogexplorer/assets/QLogExplorerIntro.mp4)
